@@ -1,0 +1,556 @@
+<!doctype html>
+<html lang="vi" data-nen="sang">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>04/12/2026 — Đau ngực tại một khoa cấp cứu nông thôn. Tôi có nên dùng thuốc tiêu sợi huyết không? Nếu có, dùng thế nào?</title>
+<style>
+:root{
+ --nen:#f2f4f6; --giay:#ffffff; --chu:#172033; --nhat:#5b6675; --vien:#e3e7ec;
+ --do:#b30000; --xanh:#004b87; --diu:#f6f8fa; --danh:#fff3cd;
+}
+:root[data-nen="toi"]{
+ --nen:#12151b; --giay:#1b2029; --chu:#e6eaf0; --nhat:#9aa5b4; --vien:#2c333f;
+ --do:#ff8a8a; --xanh:#7fb6e6; --diu:#232a35; --danh:#5a4a12;
+}
+*{box-sizing:border-box}
+html{font-size:var(--co,16px)}
+body{margin:0;background:var(--nen);color:var(--chu);
+ font-family:"Noto Sans","Segoe UI",Roboto,Arial,sans-serif;
+ font-size:1rem;line-height:1.7;-webkit-text-size-adjust:100%}
+a{color:var(--xanh)}
+.bo-cuc{display:grid;grid-template-columns:320px minmax(0,1fr);gap:22px;
+ max-width:1500px;margin:0 auto;padding:22px}
+/* ---- cột mục lục ---- */
+.muc-luc{position:sticky;top:22px;align-self:start;height:calc(100vh - 44px);
+ background:var(--giay);border-radius:16px;padding:16px 10px;display:flex;
+ flex-direction:column;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.ml-dau{display:flex;justify-content:space-between;align-items:center;
+ padding:2px 10px 10px;font-size:.78rem;font-weight:800;letter-spacing:.09em;
+ color:var(--do);border-bottom:1px solid var(--vien)}
+#phanTram{color:var(--nhat)}
+/* Thu gọn / mở lại cột mục lục. Trang nhớ lựa chọn, vì người đọc guideline
+   mở lại nhiều lần và không muốn mỗi lần lại phải thu tay. */
+.ml-dau .nut-thu{margin-left:8px;border:1px solid var(--vien);background:var(--giay);
+ color:var(--chu);border-radius:7px;padding:1px 8px;cursor:pointer;font:inherit;
+ font-size:.9rem;line-height:1.4}
+@media(min-width:981px){
+ :root[data-ml="thu"] .bo-cuc{grid-template-columns:minmax(0,1fr)}
+ :root[data-ml="thu"] .muc-luc{display:none}
+ :root[data-ml="thu"] .hien-ml{display:block}
+}
+.o-tim{padding:10px 8px 6px}
+.o-tim input{width:100%;padding:8px 10px;border:1px solid var(--vien);
+ border-radius:9px;background:var(--diu);color:var(--chu);font:inherit;font-size:.85rem}
+.tim-dieu-khien{display:flex;gap:6px;align-items:center;margin-top:6px;
+ font-size:.76rem;color:var(--nhat)}
+.tim-dieu-khien button{border:1px solid var(--vien);background:var(--giay);
+ color:var(--chu);border-radius:7px;padding:2px 9px;cursor:pointer;font:inherit}
+.ml-cuon{overflow-y:auto;flex:1;margin-top:4px}
+#dsMuc{list-style:none;margin:0;padding:0}
+#dsMuc a{display:block;padding:7px 12px;border-radius:9px;text-decoration:none;
+ color:var(--chu);font-size:.87rem;line-height:1.4}
+#dsMuc a:hover{background:var(--diu)}
+#dsMuc a.dang-doc{background:var(--diu);color:var(--do);font-weight:700;
+ box-shadow:inset 3px 0 0 var(--do)}
+#dsMuc .cap-1>a{font-weight:700}
+#dsMuc .cap-2>a{padding-left:26px;font-size:.85rem}
+#dsMuc .cap-3>a{padding-left:40px;font-size:.82rem;color:var(--nhat)}
+#dsMuc .cap-4>a,#dsMuc .cap-5>a{padding-left:54px;font-size:.8rem;color:var(--nhat)}
+/* ---- thân bài ---- */
+.dau-bai,.to-giay{background:var(--giay);border-radius:16px;
+ box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.dau-bai{padding:28px 34px;margin-bottom:22px}
+.nhan{font-size:.76rem;font-weight:800;letter-spacing:.16em;color:var(--nhat)}
+.dau-bai h1{margin:.25em 0 .35em;font-size:2rem;line-height:1.25;color:var(--do)}
+.dich-gia{color:var(--nhat);font-size:.92rem;margin:0}
+.dich-gia b{color:var(--xanh)}
+.to-giay{padding:34px 40px 60px}
+.to-giay h2{color:var(--do);font-size:1.65rem;margin:1.7em 0 .5em;
+ padding-bottom:4px;border-bottom:2px solid var(--vien)}
+.to-giay h2:first-child{margin-top:0}
+.to-giay h3{color:var(--xanh);font-size:1.3rem;margin:1.5em 0 .4em}
+.to-giay h4{font-size:1.08rem;margin:1.3em 0 .3em}
+.to-giay h5,.to-giay h6{font-size:1rem;margin:1.2em 0 .3em;color:var(--nhat)}
+.to-giay p{margin:0 0 .85em;text-align:justify}
+.to-giay p.cham{padding-left:1.35em;text-indent:-1.1em;text-align:left}
+figure{margin:1.4em 0;text-align:center}
+figure img{max-width:100%;height:auto;border:1px solid var(--vien);border-radius:10px}
+/* ---- bảng ---- */
+.tham-chieu{color:var(--xanh);font-weight:600;text-decoration:none;
+ border-bottom:1px dotted currentColor}
+.tham-chieu:hover{border-bottom-style:solid}
+.chu-thich-float{font-weight:600;margin:0 0 .4em}
+.khung-bang{overflow-x:auto;margin:1.4em 0;border-radius:10px;
+ border:1px solid var(--vien)}
+.khung-bang table{border-collapse:collapse;width:100%;font-size:.88rem;
+ table-layout:fixed}
+.to-giay p,.to-giay li,.to-giay dd{overflow-wrap:break-word}
+.to-giay sup{overflow-wrap:anywhere}
+.khung-bang td{border:1px solid var(--vien);padding:9px 11px;vertical-align:top;
+ line-height:1.5;word-wrap:break-word}
+.khung-bang td.sat{padding-left:0;padding-right:0}
+.khung-bang td.giua{text-align:center;vertical-align:middle}
+.khung-bang td.ky-hieu{font-weight:800;white-space:nowrap}
+.khung-bang td.nen-toi,.khung-bang td.nen-toi *{color:#fff}
+.khung-bang td.nen-sang,.khung-bang td.nen-sang *{color:#12151b}
+.khung-bang td span{display:block}
+.khung-bang td span.cham{padding-left:1.1em;text-indent:-1em}
+mark.danh{background:var(--danh);color:inherit;border-radius:3px}
+/* Ô có màu ép màu chữ cho cả con cháu, kể cả <mark> của phần tìm trong bài — chữ
+   trắng trên nền vàng nhạt là tìm thấy mà không nhìn thấy. Trả chữ về màu trang. */
+.khung-bang td.nen-toi mark.danh,.khung-bang td.nen-sang mark.danh,
+.khung-bang td.nen-toi mark.danh *,.khung-bang td.nen-sang mark.danh *{color:var(--chu)}
+mark.danh.dang{outline:2px solid var(--do)}
+/* ---- nút nổi ---- */
+.thanh-nut{position:fixed;right:18px;bottom:18px;display:flex;gap:8px;z-index:9}
+.thanh-nut button{width:42px;height:42px;border-radius:50%;cursor:pointer;
+ border:1px solid var(--vien);background:var(--giay);color:var(--chu);
+ font-size:1rem;font-weight:700;box-shadow:0 2px 8px rgba(0,0,0,.14)}
+.hien-ml{display:none}
+/* ---- màn hình hẹp ---- */
+@media(max-width:980px){
+ .bo-cuc{grid-template-columns:minmax(0,1fr);padding:12px}
+ .muc-luc{position:fixed;inset:0 auto 0 0;width:88%;max-width:340px;z-index:20;
+  border-radius:0;height:100vh;transform:translateX(-102%);transition:transform .2s}
+ .muc-luc.mo{transform:none}
+ .hien-ml{display:block}
+ .to-giay{padding:22px 18px 44px}
+ /* Màn hình điện thoại: giữ bề rộng tối thiểu cho bảng rồi cho cuộn ngang,
+    thay vì bóp cột hẹp tới mức "Trung bình" xuống dòng thành "Tr un g bì nh". */
+ .khung-bang table{min-width:620px}
+ .dau-bai{padding:20px}
+ .dau-bai h1{font-size:1.5rem}
+}
+/* ---- in ra giấy ---- */
+@media print{
+ /* Nền tối được nhớ trong localStorage: bật một lần là mọi lần in sau đều dính.
+    Giấy luôn trắng, nên trả bảng màu về bản sáng trước khi in — nếu không, chữ
+    #e6eaf0 in lên giấy trắng là mất hẳn. */
+ :root,:root[data-nen="toi"]{--nen:#fff;--giay:#fff;--chu:#172033;--nhat:#4a5462;
+  --vien:#c9ced5;--do:#b30000;--xanh:#004b87;--diu:#f6f8fa;--danh:#fff3cd}
+ body{background:#fff;font-size:11.5pt}
+ .muc-luc,.thanh-nut{display:none!important}
+ .bo-cuc{display:block;max-width:none;padding:0}
+ .dau-bai,.to-giay{box-shadow:none;border-radius:0;padding:0}
+ .to-giay h2,.to-giay h3{break-after:avoid}
+ .khung-bang,figure{break-inside:avoid}
+ .khung-bang td{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+.c-xanh{color:var(--xanh)} .c-do{color:var(--do)} .c-luc{color:var(--luc)} .c-nhat{color:var(--nhat)}
+:root{--luc:#1d7a3a} :root[data-nen="toi"]{--luc:#7fd49a}
+.ban-quyen{display:inline-block;margin:.4em 0 1.2em!important;padding:6px 14px;border-radius:9px;
+ background:var(--diu);border:1px solid var(--vien);color:var(--nhat);font-size:.88rem}
+.note{background:var(--diu);border-left:4px solid var(--xanh);border-radius:0 10px 10px 0;padding:10px 16px;margin:1.1em 0}
+.note p:last-child{margin-bottom:0}
+.canh-bao{background:#fff4d6;border:1px solid #e8c97a;color:#4a3a10;border-radius:10px;padding:12px 16px;margin:0 0 18px;font-size:.93em}
+:root[data-nen="toi"] .canh-bao{background:#3a2f12;border-color:#6b5a1a;color:#f0e2bd}
+.to-giay blockquote{margin:1em 0;padding:.6em 1em;border-left:4px solid var(--vien);background:var(--diu);border-radius:0 10px 10px 0}
+.to-giay ul,.to-giay ol{padding-left:1.5em;margin:0 0 .9em}
+.to-giay li{margin:.2em 0}
+.to-giay hr{border:0;border-top:1px solid var(--vien);margin:1.6em 0}
+.khung-bang th{border:1px solid var(--vien);padding:9px 11px;vertical-align:top;background:var(--diu);text-align:left;line-height:1.5}
+.khung-bang td[style*="background"],.khung-bang th[style*="background"]{color:#12151b}
+.tk p,.tk li{font-size:.9em;color:var(--nhat);text-align:left}
+figcaption,.chu-thich-anh{font-size:.88rem;color:var(--nhat);margin-top:.45em;text-align:center;line-height:1.55}
+figcaption b{color:var(--chu)}
+figure.anh-dau img{width:100%;max-height:420px;object-fit:cover}
+figure video{width:100%;max-height:78vh;background:#000;border-radius:10px;display:block}
+.khung-video{position:relative;padding-top:56.25%;margin:0;border-radius:10px;overflow:hidden;background:#000}
+.khung-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.yt{position:relative;width:100%;aspect-ratio:16/9;background:#000;cursor:pointer;display:block;border-radius:10px;overflow:hidden}
+.yt img{width:100%;height:100%;object-fit:cover;display:block;opacity:.86;border:0!important;border-radius:0!important;transition:opacity .2s}
+.yt:hover img{opacity:1}
+.yt .play{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}
+.yt .play svg{width:58px;height:58px;filter:drop-shadow(0 2px 8px rgba(0,0,0,.5))}
+.yt iframe{width:100%;height:100%;border:0;display:block}
+.badge{position:absolute;left:8px;top:8px;background:rgba(0,0,0,.72);color:#fff;font-size:11.5px;padding:2px 8px;border-radius:20px;pointer-events:none}
+.ytlink{display:inline-block;margin-left:8px;font-size:.92em;color:var(--xanh);text-decoration:none;border:1px solid var(--vien);border-radius:20px;padding:1px 10px;white-space:nowrap}
+.bo-anh{display:grid;gap:8px;margin:1em 0 1.4em;align-items:start}
+.bo-anh.cot-1{grid-template-columns:repeat(1,minmax(0,1fr))}
+.bo-anh.cot-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.bo-anh.cot-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.bo-anh.cot-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.bo-anh.cot-5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.bo-anh.cot-6{grid-template-columns:repeat(6,minmax(0,1fr))}
+.o-anh{display:block;border-radius:8px;overflow:hidden;background:#000;
+ border:1px solid var(--vien);cursor:zoom-in;line-height:0}
+.o-anh img{display:block;width:100%;height:auto}
+figure .o-anh{display:inline-block;background:none;border:0}
+figure .o-anh img{border:1px solid var(--vien);border-radius:10px}
+@media(max-width:980px){
+ .bo-anh.cot-3,.bo-anh.cot-4,.bo-anh.cot-5,.bo-anh.cot-6{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:560px){
+ .bo-anh.cot-3,.bo-anh.cot-4,.bo-anh.cot-5,.bo-anh.cot-6{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+.xem-anh{position:fixed;inset:0;z-index:50;background:rgba(8,10,14,.94);display:none;
+ flex-direction:column;align-items:center;justify-content:center;padding:14px}
+.xem-anh.mo{display:flex}
+.xem-anh img{max-width:100%;max-height:calc(100vh - 110px);object-fit:contain;border-radius:6px;background:#000}
+.xem-anh .xa-chu{color:#dfe5ec;font-size:.85rem;max-width:1100px;margin-top:10px;text-align:center;
+ line-height:1.5;max-height:5.2em;overflow:auto}
+.xem-anh .xa-dem{position:absolute;top:14px;left:18px;color:#c4ccd6;font-size:.85rem}
+.xem-anh button{position:absolute;border:0;background:rgba(255,255,255,.12);color:#fff;
+ width:46px;height:46px;border-radius:50%;font-size:1.3rem;cursor:pointer}
+.xem-anh button:hover{background:rgba(255,255,255,.25)}
+.xem-anh .xa-dong{top:12px;right:14px}
+.xem-anh .xa-truoc{left:14px;top:50%;transform:translateY(-50%)}
+.xem-anh .xa-sau{right:14px;top:50%;transform:translateY(-50%)}
+@media print{
+ .xem-anh,.canh-bao,.ytlink{display:none!important}
+ .bo-anh{break-inside:avoid}
+ .o-anh{background:none}
+}
+</style>
+</head>
+<body>
+<div class="bo-cuc">
+ <aside class="muc-luc" id="mucLuc">
+  <div class="ml-dau"><span>NỘI DUNG</span><span id="phanTram">0%</span><button
+    id="nutThu" class="nut-thu" type="button" title="Thu gọn mục lục">«</button></div>
+  <div class="o-tim">
+   <input id="oTim" type="search" placeholder="Tìm trong tài liệu…" autocomplete="off">
+   <div class="tim-dieu-khien">
+    <button id="timTruoc" type="button">↑</button>
+    <button id="timSau" type="button">↓</button>
+    <span id="demTim"></span>
+   </div>
+  </div>
+  <div class="ml-cuon"><ul id="dsMuc"></ul></div>
+ </aside>
+ <main>
+  <section class="dau-bai">
+   <div class="nhan">CASE ECG #2067 · DR. SMITH’S ECG BLOG</div>
+   <h1>04/12/2026 — Đau ngực tại một khoa cấp cứu nông thôn. Tôi có nên dùng thuốc tiêu sợi huyết không? Nếu có, dùng thế nào?</h1>
+   <p class="dich-gia"><a href="https://doctor-gau-1607.github.io/case-ecg-smith/">← Mục lục Case ECG</a></p><p class="dich-gia">Bản dịch tiếng Việt của bài <a href="https://drsmithsecgblog.com/chest-pain-at-a-rural-ed-should-i-use-thrombolytics-if-so-how/" target="_blank" rel="noopener">"Chest pain at a rural ED.  Should I use thrombolytics? If so, how?"</a> – Dr. Smith’s ECG Blog. Giữ nguyên toàn bộ 10 hình ảnh của bản gốc.</p>
+  </section>
+  <section class="to-giay" id="toGiay">
+<p>Gửi bởi Ashley Weisman MD và Emerson Floyd MD (<em>Smith và Grauer biên tập</em>).</p>
+<p>Một bệnh nhân 60 tuổi đến khám vì cảm giác đè nặng ngực kiểu bóp nghẹt và vã mồ hôi kéo dài 2 giờ. Ông đang trong một chuyến đi câu cá nên đã tìm đến một phòng cấp cứu nhỏ ở vùng nông thôn gần nơi cắm trại (một bác sĩ trực một mình ca 24 giờ, 2 điều dưỡng, 6 giường, phòng thông tim gần nhất cách 90 phút). Ông hút thuốc lá, có tiền sử nhồi máu cơ tim từ lâu, có lẽ đã đặt một stent ở đâu đó, nhưng đã ngừng dùng mọi thuốc từ một năm trước. Trong tuần qua, ông làm việc nặng hơn thường lệ và nhận thấy khó thở khi gắng sức cùng cảm giác đè nặng ngực. Đêm nay ông không ngủ được vì cảm giác đè nặng ngực tái xuất hiện khi nghỉ và ông vã mồ hôi không dứt.</p>
+<p>Điện tâm đồ đầu tiên được điều dưỡng phân loại (triage) ghi trong lúc điều dưỡng thứ hai đi đánh thức bác sĩ:</p>
+<figure><a class="o-anh" href="2026-12-04-chest-pain-at-a-rural-ed-should-i-use-thrombolytics-if-so-ho_anh/2026_11_ECG-from-Emerson.jpg"><img src="2026-12-04-chest-pain-at-a-rural-ed-should-i-use-thrombolytics-if-so-ho_anh/2026_11_ECG-from-Emerson.jpg" alt="" width="1600" height="771" loading="lazy" decoding="async"></a></figure>
+<p>Các thông số đo bằng máy tính:</p>
+<figure><a class="o-anh" href="2026-12-04-chest-pain-at-a-rural-ed-should-i-use-thrombolytics-if-so-ho_anh/2026_11_STEMI-criteria-not-met.jpg"><img src="2026-12-04-chest-pain-at-a-rural-ed-should-i-use-thrombolytics-if-so-ho_anh/2026_11_STEMI-criteria-not-met.jpg" alt="" width="664" height="152" loading="lazy" decoding="async"></a></figure>
+<p><em>— Bạn nghĩ gì? —</em></p>
+<p><span class="c-nhat">= = =</span></p>
+<p>Bác sĩ cấp cứu nhận ra ST chênh lên (STE) 1mm ở III và AVF (và nghĩ rằng đã đạt tiêu chuẩn STEMI), ST chênh lên đang tiến triển ở chuyển đạo II, ST chênh xuống ở các chuyển đạo bên cao I và AVL, và nghi ngờ điểm J chênh xuống ở V2-5. Cô gọi trung tâm điều phối chuyển viện khu vực để kích hoạt báo động STEMI và xin hội chẩn tim mạch, nhưng biết rằng vào giữa đêm, bác sĩ tim mạch có thể 20 phút sau mới gọi lại (và việc tổ chức vận chuyển bệnh nhân này sẽ mất ít nhất 30 phút).</p>
+<p>Vì vậy, như thường thấy trong thực hành ở vùng nông thôn, quyết định có dùng tiêu sợi huyết hay không và dùng như thế nào thuộc thẩm quyền của bác sĩ cấp cứu.</p>
+<ul><li>Theo ý kiến khiêm tốn của nhóm y học cấp cứu nông thôn chúng tôi, ca này minh họa cách sử dụng tối ưu <strong>Queen</strong> — một người bạn đồng hành giỏi đọc điện tâm đồ, hỗ trợ một bác sĩ cấp cứu trực một mình trước một điện tâm đồ nguy kịch vào giờ thứ 18 của ca trực 24 giờ, đơn độc giữa rừng.</li>
+<li>Queen đã đáp ứng và xác nhận mức nghi ngờ cao STEMI thành dưới.  </li></ul>
+<figure><a class="o-anh" href="2026-12-04-chest-pain-at-a-rural-ed-should-i-use-thrombolytics-if-so-ho_anh/2026_11_Queen-full-on-Emerson-ECG-scaled.jpg"><img src="2026-12-04-chest-pain-at-a-rural-ed-should-i-use-thrombolytics-if-so-ho_anh/2026_11_Queen-full-on-Emerson-ECG-scaled.jpg" alt="" width="1600" height="726" loading="lazy" decoding="async"></a></figure>
+<hr>
+<p><strong>Smith</strong>: Dù bạn ở đâu, bác sĩ cấp cứu phải đưa ra quyết định này ngay tại khoa cấp cứu. Điều này đã được các đồng nghiệp của tôi tại Hennepin Healthcare nghiên cứu cách đây hơn 30 năm. Làm như vậy giúp tiết kiệm 35 phút của thời gian “từ cửa đến kim” (door-to-needle). Sharkey SW, Brunette DD, Ruiz E, và cs. <strong>An analysis of time delays preceding thrombolysis for acute myocardial infarction.</strong> <strong>(<a href="https://pubmed.ncbi.nlm.nih.gov/2509747/" rel="noopener" target="_blank">JAMA 1989;262(22):3171–4</a>)</strong>.</p>
+<p><strong>Ngoài ra</strong>: Tổng mức ST chênh lên lớn tương quan chặt chẽ với thời gian từ cửa đến kim ngắn: Sharkey SW, Berger CR, Brunette DD, Henry TD. <strong>Impact of the electrocardiogram on the delivery of thrombolytic therapy for acute myocardial infarction. (<a href="https://pubmed.ncbi.nlm.nih.gov/8147299/" rel="noopener" target="_blank">Am J Cardiol 1994;73(8):550–3</a>)</strong>.</p>
+<p><strong>Cuối cùng, không hề có cơ sở bằng chứng cho việc lấy ST chênh lên 1 mm ở 2 chuyển đạo liên tiếp làm chỉ định dùng thuốc tiêu sợi huyết.</strong> Thực tế, chúng tôi đã chứng minh rằng chẩn đoán nhồi máu cơ tim cấp của bác sĩ, dù điện tâm đồ không có ST chênh lên, đã đủ để chỉ định điều trị tiêu sợi huyết, với nguy cơ tương đối (RR) tử vong (so với giả dược) là 0.80 (KTC: 0.67-0.96).</p>
+<ul><li>de Alencar JN, de Jesus Oliveira MH, Bulhoes E, và cs. Thrombolysis in non-ST-elevation myocardial infarction: systematic review and meta-analysis of randomised controlled trials (Tiêu sợi huyết trong nhồi máu cơ tim không ST chênh lên: tổng quan hệ thống và phân tích gộp các thử nghiệm ngẫu nhiên có đối chứng). 2025;12(2) <strong>(<a href="https://openheart.bmj.com/content/12/2/e003700" rel="noopener" target="_blank">Open Heart 2025; 12e003700</a>)</strong>.</li></ul>
+<p><span class="c-nhat">= = =</span></p>
+<p><strong>Với thời gian đến trung tâm PCI vượt quá 120 phút do phụ thuộc vào việc có sẵn đội vận chuyển cấp cứu ngoài viện (EMS) —  quyết định dùng tiêu sợi huyết</strong> <strong>cho STEMI này <em>hay</em> chuyển đi làm PCI không phải là một quyết định khó khăn</strong>.</p>
+<ul><li>Dù vậy, ngay cả khi giả định có sẵn một kíp vận chuyển — quãng đường 90 phút lái xe đến trung tâm PCI đã là sát nút, vì y văn cho thấy khi thời gian di chuyển &gt;30 phút, chỉ 43% bệnh nhân được PCI trong vòng 120 phút kể từ lần tiếp xúc y tế đầu tiên <strong>(</strong><em>Vora và cs. — </em><strong><a href="https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/1984250" rel="noopener" target="_blank">JAMA Intern Med 175(2):207-215, 2015</a>)</strong>.</li></ul>
+<hr>
+<p><span class="c-nhat">= = =</span></p>
+<h2 id="binh-luan-cua-emerson">Bình luận của Emerson:</h2>
+<p>Một độc giả thường xuyên của blog này khó có thể bị điện tâm đồ trên làm khó. Gác lại bối cảnh lâm sàng, ST chênh xuống ở các chuyển đạo bên cao và ST chênh xuống kín đáo ở các chuyển đạo trước là bằng chứng cho thiếu máu cục bộ dưới-sau theo vùng cấp máu, khó có thể là một hình ảnh giả.</p>
+<p><strong>Tuy nhiên, bất kể trình độ đọc điện tâm đồ của mỗi người ra sao, vẫn có những lý do mạnh mẽ để hỏi ý kiến Queen trong tình huống này.</strong> Bác sĩ tim mạch can thiệp đã được mời hội chẩn — <em>nhưng không có thời gian để chờ phản hồi</em>.</p>
+<ul><li>Thời gian lý tưởng từ lần tiếp xúc y tế đầu tiên đến kim khi dùng thuốc tiêu sợi huyết là &lt; 30 phút. Thuốc tiêu sợi huyết hiệu quả nhất trên huyết khối mới, với một nghiên cứu cho thấy tiêu sợi huyết trước viện cho kết cục tốt hơn PCI tiên phát khi triệu chứng khởi phát trong vòng 2 giờ trước thời điểm dùng thuốc tiêu sợi huyết (<em>Harper và Lefkovits — </em><strong><a href="https://www.mja.com.au/journal/2010/193/4/prehospital-thrombolysis-followed-early-angiography-and-percutaneous-coronary" rel="noopener" target="_blank">Med J Aust 193(4):234-237, 2010</a></strong>). </li>
+<li>Cộng cả quy trình phân loại, thời gian thăm khám bệnh nhân, và thời gian pha thuốc, chuẩn bị dùng thuốc — <strong><em>không còn thời gian cho bất kỳ sự chậm trễ nào trong quyết định dùng tiêu sợi huyết</em></strong> <strong>(</strong><em>cần đưa ra quyết định trong tối đa &lt;5 phút</em><strong>)</strong>.  </li></ul>
+<p>Sau khi dùng tiêu sợi huyết, dù thế nào đi nữa, bệnh nhân cũng cần được chuyển đến một trung tâm PCI dưới sự chăm sóc của bác sĩ tim mạch. Dù điện tâm đồ trong ca hôm nay có thể không làm khó một độc giả tinh ý của blog Smith — đó không phải là một “STEMI rõ như ban ngày” (barn door STEMI) (<em>thuật ngữ được nhân viên trước viện và khoa cấp cứu dùng để mô tả một STEMI hiển nhiên, không thể nhầm lẫn</em>). Như mọi người đọc điện tâm đồ khác, kỹ năng đọc điện tâm đồ (và sự sẵn lòng giúp đỡ vào giữa đêm) của các bác sĩ tim mạch can thiệp trải rộng trên cả một phổ. (Cần lưu ý: Ash và tôi làm việc cùng một nhóm bác sĩ can thiệp rất nhiệt tình!).</p>
+<ul><li>Một ý phản bác mà tôi từng nghe có thể nảy sinh ở đây: “Có đoạn PR chênh xuống ở các chuyển đạo dưới, khiến khó xác định mức ST chênh lên thực sự so với điểm nối PQ.” </li>
+<li>Với tôi, lập luận như vậy càng nhấn mạnh tầm quan trọng của việc rời bỏ cách nhìn lấy đoạn ST làm trung tâm đối với nhồi máu cơ tim do tắc, để chuyển sang cách nhìn bao quát cả thay đổi soi gương, tính tương xứng giữa QRS và sóng T, hình dạng sóng T và tính động của tắc mạch vành cấp ==&gt; <strong>mô hình OMI</strong>.</li></ul>
+<p>Nhưng tôi lạc đề rồi … Điểm quan trọng ở đây là <strong>bác sĩ cấp cứu đang tự đặt mình vào thế mạo hiểm khi dùng thuốc tiêu sợi huyết mà không thảo luận trước với bác sĩ tim mạch can thiệp</strong>. Không có Queen, nếu bệnh nhân cần PCI cứu vãn giữa đêm hoặc bị ICH (<em>xuất huyết trong não</em>) —<strong> họ sẽ phải một mình gánh chịu</strong>. Khả năng đọc điện tâm đồ chuyên môn sẵn có bất cứ lúc nào của Queen củng cố vị thế của bác sĩ cấp cứu trong ca này, giúp việc làm điều đúng đắn trở nên dễ dàng hơn.</p>
+<p><span class="c-nhat">= = =</span></p>
+<h2 id="gio-lam-gi-cho-thuoc-gi-bao-nhieu-theo-thu-tu-nao">Giờ làm gì? — Cho thuốc gì? Bao nhiêu? Theo thứ tự nào?</h2>
+<ul><li>Bệnh nhân này 60 tuổi, 75kg, không dùng thuốc gì, đau liên tục khi nghỉ mới xuất hiện trong 2 giờ. </li>
+<li>Ông được dùng aspirin 324mg, clopidogrel 300mg, tiếp theo là enoxaparin 30mg tiêm tĩnh mạch nhanh, Tenecteplase 40mg tiêm tĩnh mạch nhanh, và enoxaparin 75mg tiêm dưới da 15 phút sau đó.</li>
+<li>Có thể dùng heparin không phân đoạn thay cho enoxaparin với liều bolus 60U/kg (tối đa 4000 đơn vị), sau đó truyền heparin không phân đoạn 12U/kg. Các hướng dẫn của Mỹ và châu Âu khuyến cáo ưu tiên enoxaparin hơn heparin nếu dùng TNK, dù khác biệt về kết cục lâm sàng không lớn. Chúng tôi rất ưu tiên enoxaparin ở môi trường nông thôn vì dễ sử dụng, đưa thuốc nhanh, và EMS không cần quản lý một đường truyền liên tục.</li></ul>
+<p><mark><mark>Đau ngực của bệnh nhân này cải thiện sau dùng tiêu sợi huyết nhưng ông vẫn còn đau ngực một phần khi đến khoa cấp cứu của trung tâm PCI. Vì lý do này, bác sĩ tim mạch can thiệp tiếp nhận quyết định đưa ông vào phòng thông tim khoảng ba giờ sau khi bệnh nhân được dùng tiêu sợi huyết.</mark></mark></p>
+<ul><li><strong>Kết quả thông tim:</strong> Bệnh nhân có hẹp do huyết khối trong stent 90% với dòng chảy TIMI-2 tại vị trí stent cũ ở động mạch mũ đoạn gần. Ông cũng được ghi nhận dòng chảy TIMI-2 qua tổn thương 90% ở LAD đoạn gần và nhánh chéo thứ nhất, cùng tắc hoàn toàn mạn tính RCA. Tất cả, trừ RCA, đều được can thiệp, sau đó đạt dòng chảy TIMI-3. Đau ngực của bệnh nhân hết trong vòng vài giờ sau PCI và ông tự đi bộ ra viện hai ngày sau đó.</li>
+<li>Emerson: Huyết khối trong stent động mạch mũ phù hợp với điện tâm đồ chỉ điểm (index) và điện tâm đồ sau can thiệp (bên dưới), là thủ phạm cấp tính giải thích biểu hiện của bệnh nhân.
+<ul>
+<li><mark><mark>Có người có thể hỏi việc dùng tiêu sợi huyết trong ca này đem lại lợi ích gì nếu bệnh nhân vẫn cần PCI “cứu vãn” do đau ngực tuy cải thiện nhưng còn dai dẳng. Trả lời của tôi: đau ngực cải thiện nhiều khả năng tương ứng với dòng chảy cải thiện sau tiêu sợi huyết, và dòng chảy cải thiện này không chỉ cứu vớt cơ tim mà còn giảm nguy cơ ngừng tim do rung thất của bệnh nhân trong lúc vận chuyển đến trung tâm PCI. <strong>Khác biệt giữa dòng chảy TIMI-2 và TIMI-0 có thể là khác biệt giữa sống và chết.</strong></mark></mark></li>
+<li><strong>Smith</strong>: OMI thành dưới là do tắc động mạch mũ nếu động mạch mũ “ưu thế”, thông tin mà chúng tôi không được cung cấp.  Tuần hoàn “ưu thế trái” như vậy gặp ở khoảng 15% các ca OMI thành dưới.  Ngược lại, nếu tuần hoàn “ưu thế phải” (85% số người), thì thành dưới được LAD cấp máu qua tuần hoàn bàng hệ, vì RCA bị tắc hoàn toàn mạn tính.  Khi đó LAD sẽ là động mạch gây nhồi máu.  Vì cả động mạch mũ và LAD đều có dòng chảy TIMI-2 với tổn thương thủ phạm, điều này chỉ có thể xác định được qua báo cáo thông tim về ưu thế trái hay phải.</li>
+</ul>
+</li></ul>
+<figure><a class="o-anh" href="2026-12-04-chest-pain-at-a-rural-ed-should-i-use-thrombolytics-if-so-ho_anh/2026_11_unnamed.jpg"><img src="2026-12-04-chest-pain-at-a-rural-ed-should-i-use-thrombolytics-if-so-ho_anh/2026_11_unnamed.jpg" alt="" width="1336" height="679" loading="lazy" decoding="async"></a></figure>
+<p><strong>Smith</strong>: Điện tâm đồ này cho thấy <strong>tái tưới máu</strong> thành dưới và thành bên.</p>
+<p><strong>Queen vẫn nhận định là OMI đang diễn ra:</strong></p>
+<figure><a class="o-anh" href="2026-12-04-chest-pain-at-a-rural-ed-should-i-use-thrombolytics-if-so-ho_anh/2026_11_Queen-on-reperfusion-explained-scaled.jpg"><img src="2026-12-04-chest-pain-at-a-rural-ed-should-i-use-thrombolytics-if-so-ho_anh/2026_11_Queen-on-reperfusion-explained-scaled.jpg" alt="" width="1600" height="560" loading="lazy" decoding="async"></a></figure>
+<p>Queen không có lợi thế “nhìn thấy” các điện tâm đồ trước đó.  Nếu có, bà ấy sẽ nhận ra điện tâm đồ này đã cải thiện nhiều và đang tái tưới máu.  Vì tất cả những gì bà ấy thấy chỉ là riêng điện tâm đồ này, bà ấy buộc phải chẩn đoán OMI “đang diễn ra” do ST chênh xuống ở V3-4.</p>
+<p><strong>Mô hình mới nhất của chúng tôi, chưa được phát hành, nghiêng về tái tưới máu hơn là OMI đang diễn ra:</strong></p>
+<figure><a class="o-anh" href="2026-12-04-chest-pain-at-a-rural-ed-should-i-use-thrombolytics-if-so-ho_anh/2026_11_New-model-says-reperfusion.jpg"><img src="2026-12-04-chest-pain-at-a-rural-ed-should-i-use-thrombolytics-if-so-ho_anh/2026_11_New-model-says-reperfusion.jpg" alt="" width="630" height="516" loading="lazy" decoding="async"></a></figure>
+<p><span class="c-nhat">= = =</span></p>
+<h2 id="neu-benh-nhan-nay-80-tuoi-thi-sao">Nếu bệnh nhân này 80 tuổi thì sao?</h2>
+<ul><li>Các hướng dẫn khuyến cáo giảm gần như mọi thứ đi một nửa. ASA 324mg, clopidogrel 75mg, không tiêm bolus trước tiêu sợi huyết, một nửa liều TNK tính theo cân nặng, enoxaparin tiêm dưới da 0.75mg/kg thay vì 1 mg/kg. </li>
+<li>Nếu đã biết độ thanh thải creatinin của bệnh nhân &lt;30 mL/phút thì liều tiêm dưới da lại là 1 mg/kg nhưng dùng q24 giờ, không phải q12.  Vì vậy bạn có thể tiến hành với cùng liều “nạp”, nhưng giảm các liều sau khi có kết quả xét nghiệm.</li></ul>
+<p><span class="c-nhat">= = =</span></p>
+<h2 id="con-mot-so-cau-hoi-kho-hon-thi-sao">Còn một số câu hỏi khó hơn thì sao?</h2>
+<ul><li>Tôi có dùng tiêu sợi huyết cho một bệnh nhân đau ngực từng lúc &gt;12 giờ và 2 giờ đau nặng hơn, liên tục không? 
+<ul>
+<li>Smith: có, nếu điện tâm đồ cho thấy <a href="https://drsmithsecgblog.com/tag/acuteness/" rel="noopener" target="_blank">mức độ cấp tính (acuteness) cao</a>.</li>
+<li><mark><mark>Floyd: Có. Khi bệnh sử lâm sàng và điện tâm đồ cùng là bằng chứng cho tắc mạch cấp, cán cân nghiêng về điều trị ngay cả khi các triệu chứng ACS từng lúc đã bắt đầu sớm hơn.</mark></mark></li>
+</ul>
+</li>
+<li>Khả năng tôi gây chảy máu là bao nhiêu? 
+<ul>
+<li>Floyd:
+<ul>
+<li><mark><mark>Bảng tra cứu nhanh (cheat sheet) cung cấp thông tin cơ bản về vấn đề này: thuốc tiêu sợi huyết đặc hiệu fibrin có nguy cơ xuất huyết nội sọ khoảng 1%, có thể vượt 4% khi tuổi cao, cân nặng thấp, giới nữ, người Mỹ gốc Phi, tiền sử đột quỵ và huyết áp tâm thu và tâm trương tăng tại thời điểm dùng thuốc.</mark></mark></li>
+<li><mark><mark>Điều thú vị là dường như có rất ít khác biệt về tỷ lệ chảy máu nói chung giữa bệnh nhân được PCI so với PCI + tiêu sợi huyết. <a href="https://www.ovid.com/jnls/md-journal/fulltext/10.1097/md.0000000000003877~bleeding-events-associated-with-fibrinolytic-therapy-and" rel="noopener" target="_blank">Một phân tích gộp lớn</a> trên 10 RCT thấy rằng chảy máu trong 30 ngày tương tự nhau giữa 2 nhóm này (OR 1.02) nhưng vẫn ghi nhận nguy cơ ICH thấp hơn khi chỉ làm PCI (OR 0.17; KTC 95% 0.06–0.50; p=0.001).</mark></mark></li>
+<li><mark><mark><a href="https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/1984250?utm_source=openevidence&amp;utm_medium=referral" rel="noopener" target="_blank">Một nghiên cứu</a> ghi nhận bệnh nhân được PCI cứu vãn có nguy cơ chảy máu nặng 12.9% nếu PCI cứu vãn được làm 117-204 phút sau tiêu sợi huyết (OR 1.44 (1.22–1.70)), so với nguy cơ chảy máu 9.5% khi chỉ làm PCI và khoảng 9.2% khi PCI không cứu vãn + tiêu sợi huyết. Các tác giả suy đoán rằng nguy cơ chảy máu của PCI cứu vãn “có thể [đã] bị cộng dồn do việc dùng thuốc chống đông và kháng tiểu cầu quanh thủ thuật.” Cần nói rõ, PCI cứu vãn được thực hiện khẩn ngay khi đến trung tâm PCI khi, dù đã dùng tiêu sợi huyết, vẫn có bằng chứng lâm sàng và/hoặc điện tâm đồ về thiếu máu cục bộ dai dẳng.</mark></mark></li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Khả năng bệnh nhân rơi vào VT nếu tôi không dùng tiêu sợi huyết là bao nhiêu? 
+<ul>
+<li>Floyd: 
+<ul>
+<li><mark><mark>Theo bảng tra cứu, tôi cho là 5-12%. <a href="https://www.ahajournals.org/doi/10.1161/CIR.0000000000000549" rel="noopener" target="_blank">Hướng dẫn AHA/ACC/HRS năm 2017</a> ghi nhận rằng “5% đến 10% [bệnh nhân nhập viện vì nhồi máu cơ tim cấp] có rung thất hoặc VT bền bỉ trước khi đến viện” và rằng “11.6% bệnh nhân nhồi máu cơ tim ST chênh lên được làm PCI có rung thất trước PCI.” Trong <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4330064/" rel="noopener" target="_blank">bài báo được trích dẫn</a> về tỷ lệ rung thất, thời gian trung vị từ khởi phát triệu chứng đến PCI tiên phát ở các ca rung thất là 145 phút (IQR 107–207).</mark></mark></li>
+<li><mark>Một điểm bao trùm mà tôi tin là dữ liệu gợi ý: <strong>một bệnh nhân đang bị tắc mạch vành cấp hoàn toàn nhìn chung có nhiều khả năng rơi vào rung thất hơn là bị xuất huyết nội sọ nếu được dùng tiêu sợi huyết</strong>. Dựa trên phần bàn luận ở trên, giới hạn trên của nguy cơ ICH khi dùng tiêu sợi huyết (4.1%) vẫn hơi thấp hơn giới hạn dưới của nguy cơ ngừng tim do rung thất/nhịp nhanh thất ở OMI không được điều trị (có lẽ 5%).</mark></li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Có nên đưa mọi bệnh nhân vào phòng thông tim ngay khi đến trung tâm PCI sau khi dùng thuốc tiêu sợi huyết? Hay chỉ những người không có bằng chứng tái tưới máu (“nong mạch cứu vãn”)
+<ul>
+<li>Smith: Không, an toàn hơn nếu chờ 3 giờ sau tiêu sợi huyết, miễn là có bằng chứng lâm sàng (hết đau ngực) và điện tâm đồ về tái tưới máu.</li>
+<li><mark><mark>Floyd: Đồng ý, xét đến phần bàn luận ở trên về nguy cơ chảy máu của PCI cứu vãn. Thú vị là, <a href="https://www.sciencedirect.com/science/article/pii/S0002914926006909" rel="noopener" target="_blank">một nghiên cứu gần đây</a> trên những bệnh nhân đáp ứng các tiêu chuẩn “tiêu sợi huyết thành công” mà Dr. Smith đã nêu thấy rằng khoảng thời gian đến thông tim (T2C) 2-6 giờ liên quan với tử vong do mọi nguyên nhân thấp hơn (HR hiệu chỉnh, 0.87; KTC 95%, 0.78-0.98) và tử vong do tim thấp hơn (HR phân phối con hiệu chỉnh, 0.85; KTC 95%, 0.76-0.95) trong thời gian theo dõi hiện có, so với khoảng T2C 6-24 giờ. Dù nhóm 2-6 giờ có nhiều bệnh nhân có dòng chảy TIMI &lt;3 (35.97%) hơn nhóm 6-24 giờ (29.86%), có lẽ một giai đoạn kéo dài với dòng chảy dưới TIMI-3 ở nhóm sau đã gây những tác động bất lợi đáng kể bất chấp cải thiện về điện tâm đồ và lâm sàng. Tuy nhiên, như tôi đã nêu ở trên, TIMI-2 so với TIMI-0 có thể là khác biệt giữa một nhịp có tưới máu và một cơn ngừng tim do rung thất!</mark></mark></li>
+</ul>
+</li>
+<li>Tôi cần lo lắng đến mức nào về việc dùng tiêu sợi huyết cho một ca bóc tách động mạch chủ giả STEMI?
+<ul>
+<li><strong>Smith</strong>: Xem bài này: <a href="https://drsmithsecgblog.com/when-should-you-get-a-ct-scan-on-a-stemi-patient-to-rule-out-aortic-dissection/" rel="noopener" target="_blank">When should you get a CT scan on a STEMI patient to rule out aortic dissection?</a> (Khi nào nên chụp CT cho bệnh nhân STEMI để loại trừ bóc tách động mạch chủ?) <span class="c-do"><strong>Trả lời</strong>: “Hầu như không bao giờ”</span> </li>
+<li><strong>Smith</strong>: <strong>Hãy dùng siêu âm tại giường (POCUS)! </strong> Khi dùng tất cả các cửa sổ, độ nhạy là 85-90% đối với bóc tách type A.  Trừ khi xác suất tiền nghiệm rất cao, một bệnh nhân OMI có POCUS âm tính có nguy cơ cực thấp bị bóc tách động mạch chủ (AO).</li>
+<li><mark><mark>Floyd: Đồng ý. Nhưng bóng ma tác hại do điều trị gây ra khi dùng tiêu sợi huyết vẫn ám ảnh các bác sĩ cấp cứu, đặc biệt là khi dùng cho OMI, vì lý do nào đó. Cũng từng chứng kiến những chậm trễ hàng giờ trong việc dùng tiêu sợi huyết do chụp CT mạch máu (CTA) để đánh giá bóc tách ở các ca OMI, tôi nghĩ cách tiếp cận được đưa vào “bảng tra cứu” bên dưới là hợp lý <em>để tạo một khuôn khổ cho việc ra quyết định khi lo ngại bóc tách trong bối cảnh điện tâm đồ OMI</em>. Nó đưa ra tiêu chuẩn cho ba điều kiện quyết định (tiền sử bệnh nguy cơ cao, bệnh sử nguy cơ cao và dấu hiệu thăm khám nguy cơ cao), cần đáp ứng từ hai điều kiện trở lên mới cân nhắc không dùng tiêu sợi huyết. Ngoài ra, theo <a href="https://www.ahajournals.org/doi/10.1161/CIR.0b013e3181d4739e?url_ver=Z39.88-2003&amp;rfr_id=ori:rid:crossref.org&amp;rfr_dat=cr_pub%20%200pubmed" rel="noopener" target="_blank">hướng dẫn này</a>, khoảng một phần ba ca bóc tách type A có kèm tràn dịch màng ngoài tim. Dù điều này không có nghĩa là một phần ba đều phát hiện được trên siêu âm tại giường, một lần POCUS nhanh có thể phối hợp với cách tiếp cận nêu trên.</mark></mark></li>
+</ul>
+</li></ul>
+<p>Emerson: Khi dùng thuốc tiêu sợi huyết cho đột quỵ, chúng tôi thường làm việc đó với một bác sĩ thần kinh đột quỵ từ xa (telestroke) theo đúng nghĩa đen là đang nhìn qua vai chúng tôi. Không có thời gian cho sự kèm cặp như vậy khi dùng tiêu sợi huyết cho OMI. Vì vậy, tôi đã làm một bảng tra cứu nhanh để hỗ trợ quyết định dùng tiêu sợi huyết và giúp dùng đúng liều.</p>
+<ul><li>Để có ngay khi cần các chỉ định/chống chỉ định, liều dùng, cách ra quyết định chung với bệnh nhân, và điểm lại y văn then chốt, hãy cân nhắc bổ sung <a href="https://drive.google.com/file/d/1pC8Pf0OQadpUQc3SqvXQlDmbJIGIws3O/view?usp=sharing" rel="noopener" target="_blank"><strong><em>“Should I lyse this?”</em></strong> <strong>Cheat Sheet</strong></a> (bảng tra cứu nhanh “Có nên dùng tiêu sợi huyết cho ca này?”) của Emerson <a href="https://drive.google.com/file/d/1pC8Pf0OQadpUQc3SqvXQlDmbJIGIws3O/view?usp=sharing" rel="noopener" target="_blank">(đây là đường link Google Drive tới tệp pdf)</a> vào kho vũ khí y học cấp cứu nông thôn của bạn <strong>(</strong><em>được sao lại bên dưới</em><strong>)</strong>.</li></ul>
+<hr>
+<p><span class="c-nhat">= = =</span></p>
+<figure><a class="o-anh" href="2026-12-04-chest-pain-at-a-rural-ed-should-i-use-thrombolytics-if-so-ho_anh/2026_11_0-Cheat-Sheet-Page-1-11-17.21-2026-USE.jpg"><img src="2026-12-04-chest-pain-at-a-rural-ed-should-i-use-thrombolytics-if-so-ho_anh/2026_11_0-Cheat-Sheet-Page-1-11-17.21-2026-USE.jpg" alt="" width="1600" height="2142" loading="lazy" decoding="async"></a></figure>
+<hr>
+<hr>
+<figure><a class="o-anh" href="2026-12-04-chest-pain-at-a-rural-ed-should-i-use-thrombolytics-if-so-ho_anh/2026_11_0-Cheat-Sheet-Page-2-11-17.21-2026-USE.jpg"><img src="2026-12-04-chest-pain-at-a-rural-ed-should-i-use-thrombolytics-if-so-ho_anh/2026_11_0-Cheat-Sheet-Page-2-11-17.21-2026-USE.jpg" alt="" width="1600" height="2135" loading="lazy" decoding="async"></a></figure>
+<hr>
+<hr>
+<figure><a class="o-anh" href="2026-12-04-chest-pain-at-a-rural-ed-should-i-use-thrombolytics-if-so-ho_anh/2026_11_0-Cheat-Sheet-Page-3-11-18.21-2026-References-USE.jpg"><img src="2026-12-04-chest-pain-at-a-rural-ed-should-i-use-thrombolytics-if-so-ho_anh/2026_11_0-Cheat-Sheet-Page-3-11-18.21-2026-References-USE.jpg" alt="" width="1600" height="1688" loading="lazy" decoding="async"></a></figure>
+<hr>
+<p><span class="c-nhat">= = =</span></p>
+<p>======================================</p>
+<h2 id="binh-luan-cua-toi-boi-ken-grauer-md-4-12-2026">BÌNH LUẬN CỦA TÔI, bởi KEN GRAUER, MD (4/12/2026 ):</h2>
+<p>Xin ghi nhận công của Dr. Weisman và Dr. Floyd — vì phần bàn luận gợi nhiều suy nghĩ về xử trí ca OMI cấp đầy thử thách này, được điều trị tại một bệnh viện nông thôn.</p>
+<ul><li>Làm việc với tư cách bác sĩ cấp cứu trực một mình tại một khoa cấp cứu nông thôn cách phòng thông tim gần nhất 90 phút đặt ra một loạt thử thách hoàn toàn khác so với những gì gặp ở thành phố, nơi có thể tiếp cận ngay can thiệp cấp cứu.</li>
+<li>Trừ khi chúng ta hiểu rõ sự khác biệt giữa việc quyết định xem nỗ lực để có được cam kết thông tim kịp thời có cần tập trung vào thuyết phục một bác sĩ can thiệp có thể còn miễn cưỡng hay không <strong>(</strong><em>người vẫn còn “gắn bó” với mô hình STEMI lỗi thời</em><strong>)</strong> — <em>so với</em> — <strong>việc biết rằng vị trí địa lý của bạn</strong> <strong>(</strong><em>cách một trung tâm thông tim 24/7 hơn hẳn 90 phút</em><strong>)</strong> <strong>làm thay đổi cách ra quyết định tối ưu đối với bạn, với tư cách người chăm sóc <em>duy nhất</em> chịu trách nhiệm, thành việc xác định <em>ngay</em><em> tại chỗ</em>, từ một bệnh sử ngắn gọn và một điện tâm đồ kín đáo, xem có bắt đầu điều trị tiêu sợi huyết hay không</strong> <strong>(</strong><em>biết rằng nếu bệnh nhân diễn biến không tốt và gặp biến chứng — bạn có thể phải “hoàn toàn một mình” bảo vệ lý do vì sao quyết định của bạn là đúng, dù kết cục cuối cùng là xấu</em><strong>)</strong>.</li>
+<li>Để rõ ràng, trong <strong>Hình 1</strong> — tôi đã đánh dấu trên <strong>điện tâm đồ</strong> <em><strong>ban đầu</strong></em> của ca hôm nay. Tôi tập trung <em>Bình luận của tôi</em> vào việc ủng hộ quyết định đúng đắn là chọn điều trị tiêu sợi huyết <em>ngay lập tức</em> trong ca đầy thử thách này.</li></ul>
+<p><span class="c-nhat">= = =</span></p>
+<h3 id="dien-tam-do-ban-dau-cua-ca-hom-nay">Điện tâm đồ ban đầu của ca hôm nay:</h3>
+<p>Như Dr. Weisman, Floyd và Smith đã nêu — ở người đàn ông 60 tuổi có <strong>đau ngực <em>mới </em>(</strong><em>Chest Pain</em><strong>)</strong> này — <strong>điện tâm đồ <em>ban đầu</em>  </strong>hôm nay có giá trị chẩn đoán <strong>OMI <em>dưới-sau</em> cấp </strong><em>cho đến khi</em> chứng minh được điều ngược lại. Với vị trí ở nông thôn vào giữa đêm — <strong>điều trị tiêu sợi huyết <em>ngay lập tức</em></strong> là quyết định đúng đắn.</p>
+<ul><li>Như phần bàn luận ở trên của Dr. Weisman, Floyd và Smith — điện tâm đồ trong Hình 1 cho thấy <strong>ST chênh lên</strong> <em>kín đáo-nhưng-có-thật</em> ở mỗi <strong>chuyển đạo </strong><em><strong>dưới</strong></em> — kèm <strong>ST chênh xuống <em>soi gương</em></strong> ngược chiều kiểu <em>hình soi gương</em> ở <strong>chuyển đạo aVL (</strong><em>mũi tên XANH LAM ở chuyển đạo này</em><strong>)</strong>, bao gồm cả <strong>sóng T dạng <em>xuống-lên</em> ở phần tận</strong> “tố cáo” ở chuyển đạo này <strong>(</strong><em>mũi tên VÀNG</em><strong>)</strong>.</li>
+<li>Những dấu hiệu này được củng cố bởi bằng chứng rõ ràng của <strong>OMI </strong><em><strong>thành sau</strong></em> đi kèm (<em>mất đoạn ST chênh lên nhẹ dốc lên vốn bình thường thấy ở các chuyển đạo V2,V3 — với ST chênh xuống tối đa thấy ở đây tại chuyển đạo V4</em><strong>)</strong>.</li></ul>
+<p><strong>ĐIỂM THEN CHỐT (PEARL):</strong> Emerson có nhắc đến tranh luận có thể có về việc liệu đoạn PR chênh xuống nhẹ ở các chuyển đạo dưới có làm giảm giá trị (<em>phủ nhận</em>) việc xác định ST chênh lên kín đáo ở các chuyển đạo dưới hay không. Tôi đã giải quyết mối băn khoăn này trong <em>Bình luận của tôi</em> ở cuối trang của <strong>bài <a href="https://drsmithsecgblog.com/this-ecg-recorded-in-triage-was-shown/" rel="noopener" target="_blank">ngày 14 tháng Mười năm 2018</a>:</strong></p>
+<ul><li>Về tranh luận giữa các bác sĩ lâm sàng xem nên dùng <strong>đường nền <em>đoạn </em>PR </strong>hay <strong>TP </strong>để đánh giá mức độ lệch của đoạn ST — <strong><em>cả</em> đường nền đoạn PR và đoạn TP <em>đều</em> là những mốc có thể đúng</strong>, tùy theo ca cụ thể <strong>(</strong><em>ô dưới trong Hình 1 của tôi minh họa định nghĩa của 2 mốc này</em><strong>)</strong>.</li>
+<li>Thực tế lâm sàng là nhiễu hoặc trôi đường nền có thể làm mờ việc xác định thế nào là “đường nền” trong một bản ghi bất kỳ.</li>
+<li>Tôi ưu tiên dùng <strong>đường nền đoạn PR</strong> ở những bản ghi mà mốc này rõ ràng — lưu ý rằng đoạn PR thường ngắn lại <strong>(</strong><em>và không phải lúc nào cũng thẳng</em><strong>)</strong> khi tần số tim tăng.</li>
+<li>Các bác sĩ lâm sàng khác ưa dùng đường nền TP. </li>
+<li><strong><u>Đề xuất của tôi:</u> </strong>Hãy cởi mở với việc dùng <em>hoặc</em> đoạn PR hoặc đoạn TP làm “đường nền” — và đôi khi <strong>(</strong>tức là,<em><strong> </strong>khi có nhiều nhiễu và/hoặc trôi đường nền</em><strong>)</strong> dùng “trung bình theo cảm nhận tổng thể (Gestalt)” của cả hai khi không đoạn nào rõ ràng. <strong>(<a href="http://ecg-interpretation.blogspot.com/2014/06/ecg-blog-93-basic-concepts-6-systematic.html" rel="noopener" target="_blank">BẤM VÀO ĐÂY</a> </strong>— <em>để xem nguồn của Hình 1 của tôi</em><strong>)</strong>.
+<ul>
+<li>Như tôi minh họa bằng <em>các đường ngang màu ĐỎ</em> ở ô dưới trong Hình 1 — diễn giải của tôi về những gì thấy trong bản ghi này là: <strong>i<span class="c-do">)</span></strong> ST chênh lên <em>kín đáo-nhưng-có-thật</em> ở mỗi chuyển đạo dưới <strong>(</strong><em>được xác nhận bởi ST chênh xuống soi gương ở chuyển đạo aVL</em><strong>)</strong>; — và, <strong>ii<span class="c-do">)</span></strong> <em>Mất</em> rõ ràng đoạn ST chênh lên nhẹ dốc lên bình thường ở các chuyển đạo V2,V3 do OMI thành sau đi kèm.</li>
+</ul>
+</li></ul>
+<p><span class="c-nhat">= = =</span></p>
+<hr>
+<p><strong><u>Hình 1:</u> </strong>Tôi đã đánh dấu trên điện tâm đồ của ca hôm nay. Ô dưới minh họa việc dùng <em>hoặc</em> đoạn PR hoặc đoạn TP để xác định “đường nền” của đoạn ST.</p>
+<figure><a class="o-anh" href="2026-12-04-chest-pain-at-a-rural-ed-should-i-use-thrombolytics-if-so-ho_anh/2026_11_Figure-1-ECG-1-and-PR-TP-Baseline-11-16.31-2026-USE-scaled.jpg"><img src="2026-12-04-chest-pain-at-a-rural-ed-should-i-use-thrombolytics-if-so-ho_anh/2026_11_Figure-1-ECG-1-and-PR-TP-Baseline-11-16.31-2026-USE-scaled.jpg" alt="" width="1600" height="1184" loading="lazy" decoding="async"></a></figure>
+<hr>
+<p><span class="c-nhat">= = =</span></p>
+<p><span class="c-nhat">= = =</span></p>
+  </section>
+ </main>
+</div>
+<div class="thanh-nut">
+ <button id="nutMl" class="hien-ml" type="button" title="Mục lục">≡</button>
+ <button id="nutGiam" type="button" title="Chữ nhỏ hơn">A-</button>
+ <button id="nutTang" type="button" title="Chữ lớn hơn">A+</button>
+ <button id="nutNen" type="button" title="Nền sáng/tối">◐</button>
+</div>
+<div class="xem-anh" id="xemAnh" role="dialog" aria-label="Xem ảnh">
+ <span class="xa-dem"></span>
+ <button class="xa-dong" type="button" title="Đóng (Esc)">✕</button>
+ <button class="xa-truoc" type="button" title="Ảnh trước (←)">‹</button>
+ <img alt="">
+ <button class="xa-sau" type="button" title="Ảnh sau (→)">›</button>
+ <div class="xa-chu"></div>
+</div>
+<script>
+(function(){
+ var goc=document.documentElement, ds=document.getElementById('dsMuc'),
+     giay=document.getElementById('toGiay'), pt=document.getElementById('phanTram'),
+     ml=document.getElementById('mucLuc');
+ var dau=[].slice.call(giay.querySelectorAll('h2,h3,h4,h5,h6'));
+
+ // mục lục
+ dau.forEach(function(h){
+  var li=document.createElement('li');
+  li.className='cap-'+(+h.tagName[1]-1);
+  var a=document.createElement('a');
+  a.href='#'+h.id; a.textContent=h.textContent;
+  a.addEventListener('click',function(){ ml.classList.remove('mo'); });
+  li.appendChild(a); ds.appendChild(li);
+ });
+ var neo=[].slice.call(ds.querySelectorAll('a'));
+
+ function capNhat(){
+  var i=0;
+  for(var k=0;k<dau.length;k++){ if(dau[k].getBoundingClientRect().top<140) i=k; }
+  neo.forEach(function(a,k){ a.classList.toggle('dang-doc',k===i); });
+  var a=neo[i];
+  if(a){ var cuon=a.closest('.ml-cuon');
+   if(cuon){ var h=a.getBoundingClientRect(), c=cuon.getBoundingClientRect();
+    if(h.top<c.top||h.bottom>c.bottom) cuon.scrollTop+=h.top-c.top-c.height/3; } }
+  var het=document.documentElement.scrollHeight-innerHeight;
+  pt.textContent=(het>0?Math.min(100,Math.round(scrollY/het*100)):100)+'%';
+ }
+ addEventListener('scroll',capNhat,{passive:true});
+ addEventListener('resize',capNhat); capNhat();
+
+ // cỡ chữ + nền tối, nhớ lựa chọn
+ function docNho(k,md){ try{ return localStorage.getItem(k)||md; }catch(e){ return md; } }
+ function ghiNho(k,v){ try{ localStorage.setItem(k,v); }catch(e){} }
+ var co=parseInt(docNho('gl-co','16'),10);
+ function apCo(){ goc.style.setProperty('--co',co+'px'); ghiNho('gl-co',co); capNhat(); }
+ apCo();
+ goc.setAttribute('data-nen',docNho('gl-nen','sang'));
+ document.getElementById('nutTang').onclick=function(){ co=Math.min(24,co+1); apCo(); };
+ document.getElementById('nutGiam').onclick=function(){ co=Math.max(12,co-1); apCo(); };
+ document.getElementById('nutNen').onclick=function(){
+  var v=goc.getAttribute('data-nen')==='toi'?'sang':'toi';
+  goc.setAttribute('data-nen',v); ghiNho('gl-nen',v);
+ };
+ // thu gọn / mở lại cột mục lục (nhớ lựa chọn)
+ goc.setAttribute('data-ml',docNho('gl-ml',''));
+ function datMl(v){ goc.setAttribute('data-ml',v); ghiNho('gl-ml',v); capNhat(); }
+ document.getElementById('nutThu').onclick=function(){ datMl('thu'); };
+ document.getElementById('nutMl').onclick=function(){
+  // màn hình rộng: nút ≡ mở lại cột đã thu; màn hình hẹp: kéo cột ra/vào
+  if(innerWidth>980 && goc.getAttribute('data-ml')==='thu'){ datMl(''); return; }
+  ml.classList.toggle('mo');
+ };
+
+ // tìm trong bài
+ var o=document.getElementById('oTim'), dem=document.getElementById('demTim'), hit=[], vt=-1;
+ function xoaDanh(){
+  hit=[]; vt=-1;
+  var m=giay.querySelectorAll('mark.danh');
+  for(var i=0;i<m.length;i++){ var p=m[i].parentNode;
+   p.replaceChild(document.createTextNode(m[i].textContent),m[i]); p.normalize(); }
+ }
+ function danhDau(q){
+  xoaDanh();
+  if(q.length<2){ dem.textContent=''; return; }
+  var tw=document.createTreeWalker(giay,NodeFilter.SHOW_TEXT,null), nut=[], n;
+  while((n=tw.nextNode())) if(n.nodeValue.trim()) nut.push(n);
+  var kq=q.toLowerCase();
+  nut.forEach(function(n){
+   var s=n.nodeValue, l=s.toLowerCase(), i=l.indexOf(kq);
+   if(i<0) return;
+   var cha=n.parentNode, sau=n, dich=0;
+   while(i>=0){
+    var giua=sau.splitText(i-dich); dich=i+q.length;
+    sau=giua.splitText(q.length);
+    var mk=document.createElement('mark'); mk.className='danh';
+    cha.replaceChild(mk,giua); mk.appendChild(giua); hit.push(mk);
+    i=l.indexOf(kq,dich);
+   }
+  });
+  dem.textContent=hit.length?('1/'+hit.length):'0';
+  if(hit.length){ vt=0; toi(0); }
+ }
+ function toi(i){
+  if(!hit.length) return;
+  hit.forEach(function(m){ m.classList.remove('dang'); });
+  vt=(i+hit.length)%hit.length;
+  hit[vt].classList.add('dang');
+  hit[vt].scrollIntoView({block:'center',behavior:'smooth'});
+  dem.textContent=(vt+1)+'/'+hit.length;
+ }
+ var cho;
+ o.addEventListener('input',function(){ clearTimeout(cho);
+  cho=setTimeout(function(){ danhDau(o.value.trim()); },250); });
+ o.addEventListener('keydown',function(e){ if(e.key==='Enter'){ e.preventDefault();
+  toi(vt+(e.shiftKey?-1:1)); } });
+ document.getElementById('timTruoc').onclick=function(){ toi(vt-1); };
+ document.getElementById('timSau').onclick=function(){ toi(vt+1); };
+ addEventListener('beforeprint',xoaDanh);
+})();
+// xem ảnh phóng to: bấm ảnh để mở, ←/→ chuyển ảnh trong cùng bộ, Esc để đóng
+(function(){
+ var hop=document.getElementById('xemAnh'), anh=hop.querySelector('img'),
+     chu=hop.querySelector('.xa-chu'), dem=hop.querySelector('.xa-dem'), bo=[], vt=0;
+ function hien(i){
+  vt=(i+bo.length)%bo.length; var a=bo[vt], im=a.querySelector('img');
+  anh.src=a.getAttribute('href'); anh.alt=im.alt; chu.textContent=im.alt;
+  chu.style.display=im.alt?'':'none';
+  dem.textContent=bo.length>1?(vt+1)+' / '+bo.length:'';
+  hop.querySelector('.xa-truoc').style.display=hop.querySelector('.xa-sau').style.display=bo.length>1?'':'none';
+ }
+ function dong(){ hop.classList.remove('mo'); anh.removeAttribute('src'); document.body.style.overflow=''; }
+ document.getElementById('toGiay').addEventListener('click',function(e){
+  var a=e.target.closest('a.o-anh'); if(!a) return;
+  e.preventDefault();
+  var cha=a.closest('.bo-anh');
+  bo=cha?[].slice.call(cha.querySelectorAll('a.o-anh')):[a];
+  hien(bo.indexOf(a)); hop.classList.add('mo'); document.body.style.overflow='hidden';
+ });
+ hop.querySelector('.xa-dong').onclick=dong;
+ hop.querySelector('.xa-truoc').onclick=function(e){ e.stopPropagation(); hien(vt-1); };
+ hop.querySelector('.xa-sau').onclick=function(e){ e.stopPropagation(); hien(vt+1); };
+ hop.addEventListener('click',function(e){ if(e.target===hop) dong(); });
+ addEventListener('keydown',function(e){
+  if(!hop.classList.contains('mo')) return;
+  if(e.key==='Escape') dong();
+  else if(e.key==='ArrowLeft') hien(vt-1);
+  else if(e.key==='ArrowRight') hien(vt+1);
+ });
+ var x0=null;
+ hop.addEventListener('touchstart',function(e){ x0=e.touches[0].clientX; },{passive:true});
+ hop.addEventListener('touchend',function(e){ if(x0===null) return;
+  var dx=e.changedTouches[0].clientX-x0; x0=null;
+  if(Math.abs(dx)>50) hien(vt+(dx<0?1:-1)); });
+})();
+// video YouTube: chỉ tải khi bấm. YouTube trả "Lỗi 153" khi trang không gửi được referrer
+// (mở từ ổ đĩa file:// hoặc khung sandbox) — khi đó mở thẳng tab YouTube.
+(function(){
+ var giay=document.getElementById('toGiay'), ds=giay.querySelectorAll('.yt');
+ if(!ds.length) return;
+ var canEmbed=/^https?:$/.test(location.protocol) &&
+   (typeof window.origin==='undefined' || (window.origin && window.origin!=='null'));
+ var PLAY='<span class="play"><svg viewBox="0 0 68 48"><path fill="#f00" d="M66.5 7.7a8.6 8.6 0 0 0-6-6C55.2 0 34 0 34 0S12.8 0 7.5 1.7a8.6 8.6 0 0 0-6 6A90 90 0 0 0 0 24a90 90 0 0 0 1.5 16.3 8.6 8.6 0 0 0 6 6C12.8 48 34 48 34 48s21.2 0 26.5-1.7a8.6 8.6 0 0 0 6-6A90 90 0 0 0 68 24a90 90 0 0 0-1.5-16.3z"/><path fill="#fff" d="M27 34l18-10-18-10z"/></svg></span>';
+ [].forEach.call(ds,function(b){
+  var id=b.getAttribute('data-id'), n=b.getAttribute('data-n')||'Video', watch='https://www.youtube.com/watch?v='+id;
+  b.innerHTML='<img loading="lazy" src="https://i.ytimg.com/vi/'+id+'/hqdefault.jpg" alt="'+n+'">'+PLAY+'<span class="badge">▶ '+n+'</span>';
+  b.setAttribute('role','button'); b.setAttribute('tabindex','0');
+  var fig=b.closest('figure'), cap=fig&&fig.querySelector('figcaption');
+  if(!cap&&fig){ cap=document.createElement('figcaption'); fig.appendChild(cap); }
+  if(cap){ var a=document.createElement('a'); a.className='ytlink'; a.href=watch; a.target='_blank';
+   a.rel='noopener'; a.textContent='Mở trên YouTube ↗'; cap.appendChild(a); }
+  function load(){
+   if(!canEmbed){ window.open(watch,'_blank','noopener'); return; }
+   b.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?rel=0&autoplay=1" '+
+    'referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer;autoplay;clipboard-write;'+
+    'encrypted-media;gyroscope;picture-in-picture" allowfullscreen title="'+n+'"></iframe>';
+   b.style.cursor='default';
+  }
+  b.addEventListener('click',load);
+  b.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); load(); } });
+ });
+ if(!canEmbed){
+  var w=document.createElement('div'); w.className='canh-bao';
+  w.innerHTML='<b>Lưu ý:</b> trang đang mở trực tiếp từ ổ đĩa (hoặc trong khung xem trước) nên YouTube chặn phát nhúng '+
+   '(<i>Lỗi 153</i>). Bấm vào video sẽ mở tab YouTube. Đăng trang lên web (https) thì video phát ngay trong trang.';
+  giay.insertBefore(w, giay.firstChild);
+ }
+})();
+</script>
+</body>
+</html>
